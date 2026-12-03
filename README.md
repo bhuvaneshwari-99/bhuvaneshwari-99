@@ -106,32 +106,64 @@
 <!-- TECH STACK PILLS (CLEAN & GROUPED) -->
 <h3>✦ toolkit</h3>
 
-<p>
-  <b>Data & Code:</b>&nbsp;
-  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-111827?style=flat-square&logo=numpy&logoColor=013243" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-111827?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
-  <img src="https://img.shields.io/badge/R-111827?style=flat-square&logo=r&logoColor=276DC3" />
-</p>
+<!-- TECHNICAL SKILLS -->
+<h3>✦ technical skills</h3>
+<p><sub>the tools i use to turn raw data into business insights.</sub></p>
 
-<p>
-  <b>BI & Design:</b>&nbsp;
-  <img src="https://img.shields.io/badge/Power_BI-111827?style=flat-square&logo=powerbi&logoColor=F2C811" />
-  <img src="https://img.shields.io/badge/Tableau-111827?style=flat-square&logo=tableau&logoColor=E97627" />
-  <img src="https://img.shields.io/badge/Excel-111827?style=flat-square&logo=microsoftexcel&logoColor=217346" />
-  <img src="https://img.shields.io/badge/Figma-111827?style=flat-square&logo=figma&logoColor=F24E1E" />
-</p>
-
-<p>
-  <b>Databases & Cloud:</b>&nbsp;
-  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1" />
-  <img src="https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonaws&logoColor=FF9900" />
-  <img src="https://img.shields.io/badge/Google_Cloud-111827?style=flat-square&logo=googlecloud&logoColor=4285F4" />
-  <img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>⌘ SQL & Databases</b><br/><br/>
+      <img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1"/>
+      <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1"/>
+      <img src="https://img.shields.io/badge/BigQuery-111827?style=flat-square&logo=googlebigquery&logoColor=4285F4"/>
+      <br/><br/>
+      <sub>Joins · CTEs · Window Functions · Query Optimization</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>⌘ Programming & Data Analysis</b><br/><br/>
+      <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB"/>
+      <img src="https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas&logoColor=white"/>
+      <img src="https://img.shields.io/badge/NumPy-111827?style=flat-square&logo=numpy&logoColor=013243"/>
+      <img src="https://img.shields.io/badge/Matplotlib-111827?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Seaborn-111827?style=flat-square"/>
+      <br/><br/>
+      <sub>EDA · Data Cleaning · Data Validation · Statistical Analysis</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>⌘ Business Intelligence</b><br/><br/>
+      <img src="https://img.shields.io/badge/Power_BI-111827?style=flat-square&logo=powerbi&logoColor=F2C811"/>
+      <img src="https://img.shields.io/badge/Tableau-111827?style=flat-square&logo=tableau&logoColor=E97627"/>
+      <br/><br/>
+      <sub>DAX · Data Modeling · Dashboard Development · KPI Reporting</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>⌘ Excel & Reporting</b><br/><br/>
+      <img src="https://img.shields.io/badge/Excel-111827?style=flat-square&logo=microsoftexcel&logoColor=217346"/>
+      <img src="https://img.shields.io/badge/Google_Sheets-111827?style=flat-square&logo=googlesheets&logoColor=34A853"/>
+      <br/><br/>
+      <sub>Pivot Tables · VLOOKUP · XLOOKUP · Power Query · Business Reporting</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>⌘ Business & Statistical Analytics</b><br/><br/>
+      <sub>Trend Analysis · Hypothesis Testing · A/B Testing Fundamentals · Business Metrics · Data-driven Recommendations</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>⌘ Cloud & Development Tools</b><br/><br/>
+      <img src="https://img.shields.io/badge/Databricks-111827?style=flat-square&logo=databricks&logoColor=FF3621"/>
+      <img src="https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
+      <img src="https://img.shields.io/badge/Google_Cloud-111827?style=flat-square&logo=googlecloud&logoColor=4285F4"/>
+      <img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032"/>
+      <br/><br/>
+      <sub>GitHub · Jupyter Notebook · AWS Cloud Fundamentals</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
