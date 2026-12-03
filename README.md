@@ -69,8 +69,8 @@
       <sub><b>Quick-Commerce Profit Leak Engine</b></sub>
       <p>Diagnosed <b>947,752 orders</b> to uncover a <b>9.77% loss-making order rate</b> and <b>₹4.22M</b> in profit leakage. Built a Streamlit simulator to test dynamic delivery fees & A/B pricing.</p>
       <code>SQL</code> <code>Python</code> <code>Power BI</code> <code>Streamlit</code>
-      <br/><br/>
-      <a href="https://github.com/bhuvaneshwari-99"><b>→ view repo</b></a>
+      <br/><br/>  
+      <a href="https://github.com/bhuvaneshwari-99/Quick-Commerce-Profitability-Optimisation"><b>→ view repo</b></a>
     </td>
     <td width="33%" valign="top">
       <h4>02. Retail Demand AI</h4>
@@ -78,7 +78,7 @@
       <p>Benchmarked SARIMA vs. XGBoost across seasonal and promotional retail cycles, hitting a <b>6.1% forecast error</b> (<b>2.3x</b> more accurate than baseline) to optimize stock planning.</p>
       <code>Python</code> <code>XGBoost</code> <code>SARIMA</code> <code>SQL</code>
       <br/><br/>
-      <a href="https://github.com/bhuvaneshwari-99"><b>→ view repo</b></a>
+      <a href="https://github.com/bhuvaneshwari-99/Retail-Sales-Forecasting-Project"><b>→ view repo</b></a>
     </td>
     <td width="33%" valign="top">
       <h4>03. Retention & Churn</h4>
@@ -86,7 +86,7 @@
       <p>Segmented <b>648 customer profiles</b> to pinpoint a <b>74% non-subscriber gap</b>, isolating top-converting product categories to guide targeted retention campaigns.</p>
       <code>SQL</code> <code>Python</code> <code>Excel</code> <code>Power BI</code>
       <br/><br/>
-      <a href="https://github.com/bhuvaneshwari-99"><b>→ view repo</b></a>
+      <a href="https://github.com/bhuvaneshwari-99/Customer_Behavior_Analysis"><b>→ view repo</b></a>
     </td>
   </tr>
 </table>
@@ -98,8 +98,8 @@
 
 | Project | Key Business Insight | Core Tools | Link |
 | :--- | :--- | :--- | :--- |
-| **Bike Sales Dashboard** | Mapped <b>1,026 buyer profiles</b> across commute distance, region, and income brackets to isolate high-intent segments. | `Excel` `PivotTables` `Slicers` | [Explore →](https://github.com/bhuvaneshwari-99) |
-| **Retail Sales SQL Audit** | Cleaned & queried <b>2,000 transactions</b> (₹9.08L revenue) to rank peak shopping hours and category velocity. | `PostgreSQL` `pgAdmin` `Excel` | [Explore →](https://github.com/bhuvaneshwari-99) |
+| **Bike Sales Dashboard** | Mapped <b>1,026 buyer profiles</b> across commute distance, region, and income brackets to isolate high-intent segments. | `Excel` `PivotTables` `Slicers` | [Explore →](https://github.com/bhuvaneshwari-99/bike-sale-dashboard) |
+| **Retail Sales SQL Audit** | Cleaned & queried <b>2,000 transactions</b> (₹9.08L revenue) to rank peak shopping hours and category velocity. | `PostgreSQL` `pgAdmin` `Excel` | [Explore →](https://github.com/bhuvaneshwari-99/SQL-RETAIL_SALES-PROJECT1) |
 
 <br/>
 
