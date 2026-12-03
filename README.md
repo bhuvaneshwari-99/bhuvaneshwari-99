@@ -1,103 +1,143 @@
+<!-- HEADER BANNER & INTRO -->
 <div align="center">
 
-# Hi, I'm Bhuvaneshwari L 👋
+<!-- Minimalist Typing SVG Header -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&duration=3000&pause=1000&color=111827&center=true&vCenter=true&width=650&lines=hey%2C+i'm+bhuvaneshwari+l+%E2%9C%A8;data+analyst+%7C+business+analytics;turning+chaos+into+clarity." alt="Typing SVG" />
+</a>
 
-**Aspiring Data Analyst | SQL · Power BI · Excel · Python · AWS**
+<p align="center">
+  <i>"Without data, you're just another person with an opinion."</i>
+</p>
 
-📊 Turning raw data into real, actionable decisions — dashboards, insights, and reporting.
+<!-- Sleek Pill Badges -->
+<p align="center">
+  <a href="https://bhuvaneshwari-99.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/bhuvaneshwaril" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.kaggle.com/bhuvaneshwaril001" target="_blank">
+    <img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/kokwvxtnma/" target="_blank">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
 
 </div>
 
----
+<br/>
 
-## 👩‍💻 About Me
+<!-- BENTO GRID: ABOUT ME + CURRENTLY -->
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>✦ the vibe & background</h3>
+      <ul>
+        <li><b>2026 ECE Grad</b> obsessed with why numbers behave the way they do.</li>
+        <li>Bridging <b>business logic + visual storytelling</b> to find hidden revenue leaks and growth levers.</li>
+        <li><b>Motto:</b> <code>learn() → build() → break() → repeat()</code></li>
+        <li><b>Status:</b> Open to <b>Data Analyst</b> & <b>Business Analyst</b> roles.</li>
+      </ul>
+    </td>
+    <td width="42%" valign="top">
+      <h3>✦ current stack & focus</h3>
+      <ul>
+        <li>🔍 <b>Querying:</b> PostgreSQL, MySQL, BigQuery</li>
+        <li>🐍 <b>Modeling:</b> Python, SARIMA, XGBoost</li>
+        <li>📊 <b>Visuals:</b> Power BI (DAX), Excel, Tableau</li>
+        <li>☁️ <b>Leveling up:</b> Databricks & Cloud ETL</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-- 🎓 B.E. Electronics & Communication Engineering (ECE) — Fresher, ready to make an impact
-- 🔭 Currently building hands-on projects in Data Analytics & Cloud
-- 🌱 Learning Python for Data Analysis, Advanced SQL, and Power BI / Data Visualization
-- 👯 Open to collaborate on Data Analytics projects & Business Analysis case studies
-- 🤝 Looking for advanced project ideas and industry-level best practices in DA & BA
-- 💬 Ask me about SQL basics and data analysis concepts
-- ⚡ Fun fact: I have a curious mind and enjoy cracking challenging problems 🧠
+<br/>
 
----
+<!-- FEATURED CASE STUDIES (BENTO CARDS) -->
+<h3>✦ selected case studies</h3>
+<sub><i>high-impact builds with real business metrics — no fluff.</i></sub>
 
-## 🧰 Technical Skills
+<br/><br/>
 
-| Area | Tools / Technologies |
-|---|---|
-|**Artificial Intellegence**|AI tools|
-| **Programming** | Python, ,C ,R |
-| **Data Analysis** | Pandas, NumPy, Matplotlib, SciPy |
-| **Visualization / BI** | Power BI, Excel, Figma |
-| **Databases** | MySQL, PostgreSQL, Oracle |
-| **Machine Learning** | TensorFlow, Scikit-Learn |
-| **Cloud & Tools** | AWS, Git, Google Cloud |
-| **Frontend** | HTML5, CSS3 |
-|**Canva**|Designing|
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>01. Margin Console</h4>
+      <sub><b>Quick-Commerce Profit Leak Engine</b></sub>
+      <p>Diagnosed <b>947,752 orders</b> to uncover a <b>9.77% loss-making order rate</b> and <b>₹4.22M</b> in profit leakage. Built a Streamlit simulator to test dynamic delivery fees & A/B pricing.</p>
+      <code>SQL</code> <code>Python</code> <code>Power BI</code> <code>Streamlit</code>
+      <br/><br/>
+      <a href="https://github.com/bhuvaneshwari-99"><b>→ view repo</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>02. Retail Demand AI</h4>
+      <sub><b>Time-Series Forecasting Pipeline</b></sub>
+      <p>Benchmarked SARIMA vs. XGBoost across seasonal and promotional retail cycles, hitting a <b>6.1% forecast error</b> (<b>2.3x</b> more accurate than baseline) to optimize stock planning.</p>
+      <code>Python</code> <code>XGBoost</code> <code>SARIMA</code> <code>SQL</code>
+      <br/><br/>
+      <a href="https://github.com/bhuvaneshwari-99"><b>→ view repo</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>03. Retention & Churn</h4>
+      <sub><b>Customer Behavior Deep-Dive</b></sub>
+      <p>Segmented <b>648 customer profiles</b> to pinpoint a <b>74% non-subscriber gap</b>, isolating top-converting product categories to guide targeted retention campaigns.</p>
+      <code>SQL</code> <code>Python</code> <code>Excel</code> <code>Power BI</code>
+      <br/><br/>
+      <a href="https://github.com/bhuvaneshwari-99"><b>→ view repo</b></a>
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-## 📁 Featured Projects
+<!-- COMPACT DASHBOARD & SQL ARCHIVE -->
+<h3>✦ quick builds & dashboards</h3>
 
-### 📊 End to End Data Analytics 
+| Project | Key Business Insight | Core Tools | Link |
+| :--- | :--- | :--- | :--- |
+| **Bike Sales Dashboard** | Mapped <b>1,026 buyer profiles</b> across commute distance, region, and income brackets to isolate high-intent segments. | `Excel` `PivotTables` `Slicers` | [Explore →](https://github.com/bhuvaneshwari-99) |
+| **Retail Sales SQL Audit** | Cleaned & queried <b>2,000 transactions</b> (₹9.08L revenue) to rank peak shopping hours and category velocity. | `PostgreSQL` `pgAdmin` `Excel` | [Explore →](https://github.com/bhuvaneshwari-99) |
 
-| Project | Description | Tools |
-|---|---|---|
-| [Margin Console: Diagnosing Profit Leaks in Quick-Commerce](https://github.com/bhuvaneshwari-99/Quick-Commerce-Profitability-Optimizer) | Found that 9.77% of 947,752 orders lose money (₹4.22M deficit) because delivery cost (₹29 + ₹8/km) outruns small baskets, so the break-even basket rises from ~₹45 at 2 km to ~₹149 at 15 km. Built a Streamlit what-if tool to test a minimum order value or distance-tiered fee by city and platform, and designed the A/B test to measure customer response. Pipeline: PostgreSQL/BigQuery → Python | SQL, Python, Power BI |
-| [Customer Behavior Analysis](https://github.com/bhuvaneshwari-99/Customer_Behavior_Analysis) | Uncovered a 74% non-subscriber base and identified top-performing product categories, pointing to a clear opportunity to boost subscription conversion and focus marketing spend on the highest-performing categories. Based on a Power BI dashboard analyzing 648 customers. | SQL, Python, Excel, Power BI |
-| [AI-Powered Demand Forecasting for Retail](https://github.com/bhuvaneshwari-99/Retail-Sales-Forecasting-Project) | Recommended prioritizing forecast accuracy for Electronics (43% of revenue), building holidays into inventory planning (72% of feature importance), treating promotions as a measured +43% demand lever, baking in a standing +18% weekend adjustment, and using one shared model across stores (only 22% performance range) instead of five. Achieved 6.1% forecast error, 2.3x more accurate than a naive baseline, using SQL + Python (SARIMA vs. XGBoost). | SQL, Python, SARIMA, XGBoost, AI tools |
+<br/>
 
+<!-- TECH STACK PILLS (CLEAN & GROUPED) -->
+<h3>✦ toolkit</h3>
 
-### 📈 Power BI & Excel Dashboards
+<p>
+  <b>Data & Code:</b>&nbsp;
+  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-111827?style=flat-square&logo=numpy&logoColor=013243" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-111827?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
+  <img src="https://img.shields.io/badge/R-111827?style=flat-square&logo=r&logoColor=276DC3" />
+</p>
 
-| Project | Description | Tools |
-|---|---|---|
-| [Bike Sale Dashboard — Customer Purchase Analysis](https://github.com/bhuvaneshwari-99/bike-sale-dashboard) | Analyzed 1,026 customer records using Excel to identify key bike-purchase drivers, uncovering a 60.2% purchase rate among customers owning zero cars and a 58.9% rate in the Pacific region. Developed an interactive dashboard using PivotTables, PivotCharts, and Slicers, translating customer segmentation insights into actionable recommendations for targeted marketing and sales strategies | Microsoft Excel (PivotTables, PivotCharts, Slicers, Data Analysis, Dashboard Development) |
-| [Retail Sales Analysis (SQL Project)](https://github.com/bhuvaneshwari-99/SQL-RETAIL_SALES-PROJECT1) | Analyzed 2,000 retail transactions using PostgreSQL, performing data cleaning and EDA to identify 1,987 valid records and 155 unique customers. Identified ₹9.08 lakh in total revenue, Electronics as the top-performing category (₹3.11 lakh), and key customer and sales trends to support business decisions. | SQL (PostgreSQL), pgAdmin, Excel |
+<p>
+  <b>BI & Design:</b>&nbsp;
+  <img src="https://img.shields.io/badge/Power_BI-111827?style=flat-square&logo=powerbi&logoColor=F2C811" />
+  <img src="https://img.shields.io/badge/Tableau-111827?style=flat-square&logo=tableau&logoColor=E97627" />
+  <img src="https://img.shields.io/badge/Excel-111827?style=flat-square&logo=microsoftexcel&logoColor=217346" />
+  <img src="https://img.shields.io/badge/Figma-111827?style=flat-square&logo=figma&logoColor=F24E1E" />
+</p>
 
+<p>
+  <b>Databases & Cloud:</b>&nbsp;
+  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1" />
+  <img src="https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonaws&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Google_Cloud-111827?style=flat-square&logo=googlecloud&logoColor=4285F4" />
+  <img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032" />
+</p>
 
----
+<br/>
 
-## 🔗 Let's Connect
-
-- 🌐 **Portfolio:** [Visit My Portfolio](https://genuine-pegasus-129645.netlify.app/)
-- 💼 **LinkedIn:** [linkedin.com/in/bhuvaneshwaril](https://linkedin.com/in/bhuvaneshwaril)
-- 📧 **Email:** [lbhuvaneshwari729@gmail.com](mailto:lbhuvaneshwari729@gmail.com)
-- 💻 **Kaggle:** [bhuvaneshwaril001](https://www.kaggle.com/bhuvaneshwaril001)
-- 🧩 **HackerRank:** [1ep22ec019](https://www.hackerrank.com/profile/1ep22ec019)
-- 🧠 **LeetCode:** [kokwvxtnma](https://leetcode.com/u/kokwvxtnma/)
-- 🌱 **HackerEarth:** [1ep22ec019](https://www.hackerearth.com/@1ep22ec019)
-
-
----
-
-## 🎯 Career Focus
-
-- Building a strong foundation in SQL, Python, and Power BI for real-world data analysis
-- Seeking opportunities as a **Data Analyst** or **Business Analyst** to apply analytical and visualization skills
-- Interested in turning messy, raw datasets into clear dashboards and business insights
-- Growing toward advanced analytics, forecasting, and data storytelling
-
----
-
-## 💬 Quote I Live By
-
-> "Without data, you're just another person with an opinion."
-
----
-
-## ⭐ GitHub Highlights
-
-- 🌱 Actively learning and building in the data analytics space
-- 📌 Bookmarked repos covering SQL, Power BI, and data visualization practice
-- 🧠 Practicing problem solving on HackerRank, LeetCode, and GeeksforGeeks
-- 🚀 Currently focused on shipping polished, portfolio-ready analytics projects
-
----
-
+<!-- MINIMAL FOOTER & STATS -->
 <div align="center">
-
-*Always learning, always building 🚀*
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhuvaneshwari-99&theme=transparent&hide_border=true&ring=111827&fire=111827&currStreakLabel=111827" alt="GitHub Streak" />
+  <br/>
+  <sub><b>off the clock:</b> 80+ LeetCode problems solved • HackerRank SQL • exploring AI & AR assistive tech ✨</sub>
 </div>
