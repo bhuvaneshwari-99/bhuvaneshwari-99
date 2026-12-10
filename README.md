@@ -56,7 +56,10 @@
 
 <br/>
 
-<img>![Uploading Gemini_Generated_Image_3j1vjh3j1vjh3j1v (1).png…]()
+<p align="center">
+  <img src="![Uploading Gemini_Generated_Image_3j1vjh3j1vjh3j1v (1).png…]()
+" alt="Dashboard Preview" width="700">
+</p>
 
 
 <!-- FEATURED CASE STUDIES (BENTO CARDS) -->
