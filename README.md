@@ -57,8 +57,11 @@
 <br/>
 
 <p align="center">
-  <img src="![Uploading Gemini_Generated_Image_3j1vjh3j1vjh3j1v (1).png…]()
-" alt="Dashboard Preview" width="700">
+  <img src="!Uploading Gemini_Generated_Image_3j1vjh3j1vjh3j1v (1).png…()
+" , width="700">
+</p>
+<p align="center">
+  <img src="PASTE-THE-GENERATED-URL-HERE" alt="Dashboard Preview" width="700">
 </p>
 
 
