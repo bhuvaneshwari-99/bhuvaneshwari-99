@@ -56,6 +56,9 @@
 
 <br/>
 
+<img>![Uploading Gemini_Generated_Image_3j1vjh3j1vjh3j1v (1).png…]()
+
+
 <!-- FEATURED CASE STUDIES (BENTO CARDS) -->
 <h3>✦ selected case studies</h3>
 <sub><i>high-impact builds with real business metrics — no fluff.</i></sub>
