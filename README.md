@@ -1,6 +1,6 @@
 # Hi, I'm Bhuvaneshwari L
  
-**Aspiring Data Analyst / Business Analyst** · SQL · Python · Power BI · Excel
+[![Data Analyst and Business Analyst. SQL, Python, Power BI, Excel. Turning chaos into clarity.](https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=22&duration=3000&pause=1000&color=2563EB&vCenter=true&width=600&height=40&lines=Aspiring+Data+Analyst+%2F+Business+Analyst;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+Excel;Turning+chaos+into+clarity.)](https://git.io/typing-svg)
  
 I'm a 2026 ECE graduate who likes finding out *why* the numbers move. I turn raw data into clear findings and practical next steps for the business.
  
